@@ -1,0 +1,36 @@
+# --- Keil uVision / MDK-ARM build outputs ---
+Objects/
+Listings/
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.tra
+*.d
+*.o
+*.obj
+*.crf
+*.sbr
+*.dep
+*.build_log.htm
+*.htm
+
+# --- Keil user-specific / UI state ---
+*.uvoptx
+*.uvguix.*
+JLink*.log
+*.jlink
+KeilLog.txt
+
+# --- CMSIS-Pack / RTE (แนะนำให้รีเจนจาก .rteconfig) ---
+RTE/**
+!RTE/Config/**
+!RTE/Device/**
+!RTE/RTE_Components.h
+*.rteconfig
+
+# --- Misc / OS noise ---
+.DS_Store
+Thumbs.db
